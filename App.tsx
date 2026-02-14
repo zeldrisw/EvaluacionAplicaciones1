@@ -1,20 +1,27 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import React from "react";
+// import { ClasificarScreen } from "./src/screens/ClasificarScreen";
+//import { Figura1Screen } from "./src/screens/Figura1Screen";
+//import { Figura2Screen } from "./src/screens/Figura2Screen";
+//import { Figura3Screen } from "./src/screens/Figura3Screen";
+//import { Figura4Screen } from "./src/screens/Figura4Screen";
+//import { Figura5Screen } from "./src/screens/Figura5Screen";
+// import { Figura6Screen } from "./src/screens/Figura6Screen";
+//import { Figura7Screen } from "./src/screens/Figura7Screen";
+//import { Figura8Screen } from "./src/screens/Figura8Screen";
+import { Figura9Screen } from "./src/screens/Figura9Screen";
 
-export default function App() {
+const App = () => {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+    //<ClasificarScreen />  
+    //<Figura1Screen />
+    //<Figura2Screen />
+    //<Figura3Screen />
+    //<Figura4Screen />
+    //<Figura5Screen />
+    //<Figura6Screen />
+    //<Figura7Screen />
+    //<Figura8Screen />
+    <Figura9Screen />
   );
-}
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
+};
+export default App;
